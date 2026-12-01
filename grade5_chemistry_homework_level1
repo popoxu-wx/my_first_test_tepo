@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grade 5 Chemistry Homework - Level 1</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.45in;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 15px 20px;
+    font-size: 10.5pt;
+    line-height: 1.38;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2.5px solid #0284c7;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+  .header-title h1 {
+    margin: 0;
+    font-size: 16pt;
+    color: #0369a1;
+  }
+  .header-title p {
+    margin: 2px 0 0 0;
+    font-size: 9.5pt;
+    color: #475569;
+  }
+  .student-info {
+    text-align: right;
+    font-size: 9.5pt;
+  }
+  .student-info div {
+    margin-top: 4px;
+  }
+  .section-title {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-left: 4px solid #0284c7;
+    margin: 10px 0 8px 0;
+    font-size: 10.5pt;
+  }
+  .question {
+    margin-bottom: 9px;
+  }
+  .q-num {
+    font-weight: bold;
+    color: #0369a1;
+  }
+  .options {
+    display: flex;
+    gap: 18px;
+    margin-top: 3px;
+    padding-left: 18px;
+    font-size: 10pt;
+  }
+  .write-line {
+    border-bottom: 1px solid #94a3b8;
+    height: 18px;
+    margin-left: 18px;
+    margin-top: 2px;
+  }
+  .table-box {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 8px 0;
+    font-size: 9.5pt;
+  }
+  .table-box th, .table-box td {
+    border: 1px solid #cbd5e1;
+    padding: 5px 8px;
+    text-align: left;
+  }
+  .table-box th {
+    background-color: #f1f5f9;
+    color: #0f172a;
+  }
+  @media print {
+    body { padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-title">
+    <h1>Grade 5 Science: Matter &amp; Changes (Level 1)</h1>
+    <p>Ontario Curriculum &bull; Properties of and Changes in Matter</p>
+  </div>
+  <div class="student-info">
+    <div>Name: ______________________</div>
+    <div>Date: _______________________</div>
+  </div>
+</div>
+
+<div class="section-title">Part A: Multiple Choice (Circle the best answer)</div>
+
+<div class="question">
+  <span class="q-num">1.</span> Which state of matter has a <b>fixed volume</b>, but changes its <b>shape</b> to match the container it is poured into?
+  <div class="options">
+    <span>A) Solid</span>
+    <span>B) Liquid</span>
+    <span>C) Gas</span>
+    <span>D) Plasma</span>
+  </div>
+</div>
+
+<div class="question">
+  <span class="q-num">2.</span> When water vapour in the air cools down on a cold window and turns into tiny water droplets, this change of state is called:
+  <div class="options">
+    <span>A) Evaporation</span>
+    <span>B) Melting</span>
+    <span>C) Condensation</span>
+    <span>D) Freezing</span>
+  </div>
+</div>
+
+<div class="question">
+  <span class="q-num">3.</span> Which of the following is a clear clue that a <b>chemical change</b> has occurred?
+  <div class="options">
+    <span>A) Ice melts into a puddle</span>
+    <span>B) Paper is cut into small squares</span>
+    <span>C) Bubbles of gas form without heating</span>
+    <span>D) Sugar dissolves in warm water</span>
+  </div>
+</div>
+
+<div class="question">
+  <span class="q-num">4.</span> Why is burning a wooden log in a campfire considered a chemical change?
+  <div class="options">
+    <span>A) The wood gets smaller</span>
+    <span>B) New substances (ash and smoke) are formed</span>
+    <span>C) It happens very quickly</span>
+    <span>D) The wood changes shape</span>
+  </div>
+</div>
+
+<div class="section-title">Part B: Classify the Change (Check Physical Change or Chemical Change)</div>
+
+<table class="table-box">
+  <tr>
+    <th style="width: 56%;">Everyday Scenario</th>
+    <th style="width: 22%;">Physical Change</th>
+    <th style="width: 22%;">Chemical Change</th>
+  </tr>
+  <tr>
+    <td><b>5.</b> Melting a bar of chocolate in the sun</td>
+    <td>&#9744;</td>
+    <td>&#9744;</td>
+  </tr>
+  <tr>
+    <td><b>6.</b> Baking soda and vinegar fizzing in a volcano model</td>
+    <td>&#9744;</td>
+    <td>&#9744;</td>
+  </tr>
+  <tr>
+    <td><b>7.</b> Leaving an iron nail outside in the rain until it rusts</td>
+    <td>&#9744;</td>
+    <td>&#9744;</td>
+  </tr>
+  <tr>
+    <td><b>8.</b> Crushing an empty aluminum pop can</td>
+    <td>&#9744;</td>
+    <td>&#9744;</td>
+  </tr>
+</table>
+
+<div class="section-title">Part C: Short Answer (Answer in complete sentences)</div>
+
+<div class="question">
+  <span class="q-num">9.</span> You pump air into a flat bicycle tire. Explain how this shows that <b>gases</b> do not have a fixed shape or a fixed volume.
+  <div class="write-line"></div>
+  <div class="write-line"></div>
+</div>
+
+<div class="question">
+  <span class="q-num">10.</span> When you toast a slice of bread, it turns dark brown and smells different. Is this a physical or chemical change? Give <b>two clues</b> from the scenario that prove your answer.
+  <div class="write-line"></div>
+  <div class="write-line"></div>
+</div>
+
+</body>
+</html>
